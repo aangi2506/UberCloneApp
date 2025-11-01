@@ -1,0 +1,394 @@
+.header {
+  height: 50px;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 10px;
+  /* gap: 20px; */
+}
+
+.he {
+  color: white;
+  font-size: smaller;
+}
+
+.font {
+  font-family: "Mozilla Headline", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  font-size: larger;
+}
+
+.hea {
+  color: white;
+  position: relative;
+  display: inline-block;
+  font-size: smaller;
+}
+
+.dropdown {
+  color: rgb(182, 181, 181);
+  display: none;
+  background-color: white;
+  padding: 5px;
+  width: 200px;
+  position: absolute;
+  z-index: 1;
+}
+
+.hea:hover .dropdown {
+  display: block;
+  cursor: pointer;
+}
+
+.middle{
+    display: flex;
+    padding: 10px;
+    margin: 10px;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+/* .mid{
+    display: flex;
+    flex-direction: row;
+} */
+
+.fa{
+    font-weight: bolder;
+    font-size: xx-large;
+}
+.m2{
+    font-size: xx-large;
+}
+.font1 {
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  font-style: normal;
+  font-size: xx-large;
+}
+
+.mid1{
+    color: rgb(180, 177, 177);
+}
+
+.mid3{
+    display: flex;
+}
+
+.suggest{
+  height: 100%;
+  width: 100%;
+  margin-left: 5px;
+}
+
+.sug{
+  height: 100%;
+  display: flex;
+  margin: 5px;
+}
+
+.all{
+  height: 100%;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  background-color: rgb(241, 240, 240);
+  border-radius: 10px;
+}
+.details{
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.dee1{
+  width: 300px;
+}
+
+.account{
+  height: 100%;
+  width: 100%;
+}
+
+.acco1{
+  font-size: x-large;
+  font-weight: bolder;
+  display: flex;
+  padding: 10px;
+  margin: 10px;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.benifit{
+  height: 100%;
+  font-size: xx-large;
+  font-weight: bold;
+}
+
+.imgss{ 
+  display: flex;
+  justify-content: end;
+  border-radius: 10px;
+  height: 100%;
+  width: 900px;
+  background-color: rgb(157, 205, 214);
+}
+
+.plan{
+  height: 100%;
+  display: flex;
+  padding: 10px;
+  margin: 10px;
+  flex-direction: row;
+  align-content: center;
+  justify-content: center;
+}
+
+.plan1{
+  display: flex;
+  font-size: larger;
+  width: 500px;
+}
+
+.plan2{
+  font-size: large;
+  font-weight: bold;
+}
+
+.benef{
+  height: 100%;
+  width: 100%;
+  border: 1px solid rgb(243, 238, 238);
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  margin-top: 35px;
+  flex-direction: column;
+}
+.drivers{
+  height: 100%;
+}
+
+.driver{
+  height: 100%;
+  width: 100%;
+}
+
+ .drive{
+  height: 100%;
+  width: 100%;
+  padding: 10px;
+  display: flex;
+  margin-top: 35px;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.drives1{
+  margin: 10px;
+  padding: 10px;
+  width: 450px;
+  font-size: xx-large;
+  font-weight: bolder;
+}
+
+.drives2{
+  margin: 10px;
+  padding: 10px;
+  width: 450px;
+  font-size: larger;
+  font-weight: lighter;
+}
+
+.renting{
+  height: 100%;
+  width: 100%;
+}
+
+ .rented{
+  height: 100%;
+  width: 100%;
+  padding: 10px;
+  display: flex;
+  margin-top: 35px;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.imag{
+  height: 100%;
+}
+
+.rentt1{
+  margin: 10px;
+  padding: 10px;
+  width: 450px;
+  font-size: xx-large;
+  font-weight: bolder;
+}
+
+.rentt2{
+  margin: 10px;
+  padding: 10px;
+  width: 450px;
+  font-size: larger;
+  font-weight: lighter;
+}
+
+.business{
+  height: 100%;
+  width: 100%;
+}
+
+.buss1{
+  font-size: x-large;
+  font-weight: bolder;
+  display: flex;
+  padding: 10px;
+  margin: 10px;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.qrcode{
+  height: 100%;
+  width: 100%;
+  background-color: lightgrey;
+}
+
+.qr{
+  height: 100%;
+  display: flex;
+  font-size: xx-large;
+  font-weight: bolder;
+  margin: 10px;
+  padding: 10px;
+  flex-direction: row;
+
+}
+
+.image{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+
+.imgee{
+  
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: row;
+}
+.download1
+{
+  width: 500px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+}
+
+.download2
+{
+  width: 500px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+}
+
+.footer{
+  background-color: black;
+  height: 100%;
+  width: 100%;
+  color: white;
+}
+/* .foot{
+  display: flex;
+  flex-direction: column;
+} */
+.foot1{
+  font-size: larger;
+  font-weight: bolder;
+  color: white;
+}
+
+.foot2{
+  font-size: large;
+  font-weight: lighter;
+  color: white;
+  gap: 10px;
+  padding: 10px;
+  margin: 10px;
+}
+
+.comapny{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+
+.icons{
+  display: flex;
+  flex-direction: row;
+  padding-top: 10px;
+  gap:15%;
+}
+
+.store{
+  display: flex;
+  justify-content: space-around;
+}
+
+@media only screen and (max-width: 768px) {
+  .hw{
+    display: none;
+  }
+
+  .imgg{
+    display: none;
+}
+  .all{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+  }
+
+  .acco1{
+    flex-direction: column;
+  }
+
+  .buss1{
+    flex-direction: column;
+  }
+  .plan{
+    flex-direction: column;
+  }
+
+  .benefit{
+    flex-direction: column;
+  }
+
+  .imgss{
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .renting{
+    flex-direction: column;
+  }
+  .rented{
+    flex-direction: column;
+  }
+  
+
+  .drive{
+    flex-direction: column;
+  }
+}
